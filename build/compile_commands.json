@@ -1,0 +1,392 @@
+[
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Core/Src/main.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Core/Src/main.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_hal_msp.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Core/Src/stm32f1xx_hal_msp.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Core/Src/stm32f1xx_hal_msp.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_hal_msp.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_it.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Core/Src/stm32f1xx_it.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Core/Src/stm32f1xx_it.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_it.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Core/Src/syscalls.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Core/Src/syscalls.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Core/Src/syscalls.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Core/Src/syscalls.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Core/Src/sysmem.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Core/Src/sysmem.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Core/Src/sysmem.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Core/Src/sysmem.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Core/Src/system_stm32f1xx.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Core/Src/system_stm32f1xx.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Core/Src/system_stm32f1xx.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Core/Src/system_stm32f1xx.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc_ex.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc_ex.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc_ex.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc_ex.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_can.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_can.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_can.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_can.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cec.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cec.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cec.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cec.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_crc.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_crc.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_crc.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_crc.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dac.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dac.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dac.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dac.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dac_ex.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dac_ex.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dac_ex.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dac_ex.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_eth.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_eth.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_eth.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_eth.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_hcd.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_hcd.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_hcd.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_hcd.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2s.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2s.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2s.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2s.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_irda.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_irda.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_irda.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_irda.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_iwdg.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_iwdg.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_iwdg.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_iwdg.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_mmc.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_mmc.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_mmc.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_mmc.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_nand.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_nand.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_nand.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_nand.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_nor.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_nor.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_nor.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_nor.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pccard.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pccard.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pccard.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pccard.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pcd.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pcd.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pcd.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pcd.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pcd_ex.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pcd_ex.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pcd_ex.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pcd_ex.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rtc.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rtc.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rtc.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rtc.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rtc_ex.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rtc_ex.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rtc_ex.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rtc_ex.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_sd.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_sd.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_sd.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_sd.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_smartcard.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_smartcard.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_smartcard.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_smartcard.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_sram.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_sram.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_sram.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_sram.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_usart.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_usart.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_usart.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_usart.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_wwdg.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_wwdg.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_wwdg.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_wwdg.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_adc.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_adc.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_adc.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_adc.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_crc.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_crc.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_crc.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_crc.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_dac.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_dac.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_dac.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_dac.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_dma.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_dma.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_dma.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_dma.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_exti.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_exti.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_exti.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_exti.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_fsmc.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_fsmc.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_fsmc.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_fsmc.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_gpio.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_gpio.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_gpio.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_gpio.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_i2c.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_i2c.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_i2c.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_i2c.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_pwr.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_pwr.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_pwr.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_pwr.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_rcc.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_rcc.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_rcc.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_rcc.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_rtc.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_rtc.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_rtc.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_rtc.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_sdmmc.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_sdmmc.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_sdmmc.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_sdmmc.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_spi.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_spi.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_spi.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_spi.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_tim.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_tim.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_tim.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_tim.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_usart.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_usart.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_usart.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_usart.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_usb.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_usb.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_usb.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_usb.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -Wall -Wextra -Wpedantic -fdata-sections -ffunction-sections -O0 -g3 -std=gnu11 -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_utils.c.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_utils.c",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_utils.c",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_utils.c.o"
+},
+{
+  "directory": "/home/shiv/Desktop/roboticarmwaterwizard/build",
+  "command": "arm-none-eabi-gcc -DSTM32F103xB -DUSE_HAL_DRIVER -I/home/shiv/Desktop/roboticarmwaterwizard/Core/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include -I/home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include  -mcpu=cortex-m3  -x assembler-with-cpp -MMD -MP -g -o CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/startup_stm32f103xb.s.o -c /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/startup_stm32f103xb.s",
+  "file": "/home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/startup_stm32f103xb.s",
+  "output": "CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/startup_stm32f103xb.s.o"
+}
+]

@@ -1,0 +1,5 @@
+/home/shiv/Desktop/roboticarmwaterwizard/build/CMakeFiles/roboticarmwaterwizard.dir
+/home/shiv/Desktop/roboticarmwaterwizard/build/CMakeFiles/flash.dir
+/home/shiv/Desktop/roboticarmwaterwizard/build/CMakeFiles/pflash.dir
+/home/shiv/Desktop/roboticarmwaterwizard/build/CMakeFiles/edit_cache.dir
+/home/shiv/Desktop/roboticarmwaterwizard/build/CMakeFiles/rebuild_cache.dir

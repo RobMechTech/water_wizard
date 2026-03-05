@@ -1,0 +1,26 @@
+CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc_ex.c.o: \
+ /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc_ex.c \
+ /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h \
+ /home/shiv/Desktop/roboticarmwaterwizard/Core/Inc/stm32f1xx_hal_conf.h \
+ /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h \
+ /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h \
+ /home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h \
+ /home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h \
+ /home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include/core_cm3.h \
+ /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+ /home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include/cmsis_version.h \
+ /home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include/cmsis_compiler.h \
+ /home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Include/cmsis_gcc.h \
+ /home/shiv/Desktop/roboticarmwaterwizard/Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h \
+ /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h \
+ /usr/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+ /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h \
+ /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h \
+ /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h \
+ /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h \
+ /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h \
+ /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h \
+ /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h \
+ /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h \
+ /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h \
+ /home/shiv/Desktop/roboticarmwaterwizard/Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h

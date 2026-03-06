@@ -1967,6 +1967,8 @@ Discarded input sections
                 0x00000000      0x308 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.o
  .text.HAL_GPIO_DeInit
                 0x00000000      0x178 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.o
+ .text.HAL_GPIO_TogglePin
+                0x00000000       0x32 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.o
  .text.HAL_GPIO_LockPin
                 0x00000000       0x4e CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.o
  .text.HAL_GPIO_EXTI_IRQHandler
@@ -4601,267 +4603,265 @@ LOAD /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-m/nofp/crtn.o
                 0x08000000                g_pfnVectors
                 0x0800010c                        . = ALIGN (0x4)
 
-.text           0x0800010c      0xf74
+.text           0x0800010c      0xec4
                 0x0800010c                        . = ALIGN (0x4)
  *(.text)
  .text          0x0800010c       0x88 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-m/nofp/crtbegin.o
  .text          0x08000194       0x50 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(libc_a-init.o)
                 0x08000194                __libc_init_array
  *(.text*)
+ .text.main     0x080001e4      0x1ec CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+                0x080001e4                main
  .text.read_input_debounced
-                0x080001e4       0x38 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+                0x080003d0       0x38 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
  .text.get_active_input_index
-                0x0800021c       0x50 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .text.led_update_nonblocking
-                0x0800026c       0x64 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .text.main     0x080002d0      0x1f0 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
-                0x080002d0                main
+                0x08000408       0x50 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
  .text.start_recording
-                0x080004c0       0x3c CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+                0x08000458       0x30 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
  .text.stop_recording_and_save
-                0x080004fc       0x8c CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+                0x08000488       0x80 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
  .text.erase_stored
-                0x08000588       0x6c CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+                0x08000508       0x2c CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
  .text.flash_save_from_ram
-                0x080005f4       0xec CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+                0x08000534       0xec CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
  .text.flash_load_to_ram
-                0x080006e0       0xb8 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+                0x08000620       0xb8 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
  .text.play_stored
-                0x08000798      0x158 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+                0x080006d8      0x128 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .text.flash_erase_page
+                0x08000800       0x70 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
  .text.SystemClock_Config
-                0x080008f0        0xc CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
-                0x080008f0                SystemClock_Config
+                0x08000870        0xc CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+                0x08000870                SystemClock_Config
  .text.MX_GPIO_Init
-                0x080008fc        0xc CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+                0x0800087c        0xc CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
  .text.HAL_MspInit
-                0x08000908       0x64 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_hal_msp.c.o
-                0x08000908                HAL_MspInit
+                0x08000888       0x64 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_hal_msp.c.o
+                0x08000888                HAL_MspInit
  .text.NMI_Handler
-                0x0800096c        0xc CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_it.c.o
-                0x0800096c                NMI_Handler
+                0x080008ec        0xc CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_it.c.o
+                0x080008ec                NMI_Handler
  .text.HardFault_Handler
-                0x08000978        0x8 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_it.c.o
-                0x08000978                HardFault_Handler
+                0x080008f8        0x8 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_it.c.o
+                0x080008f8                HardFault_Handler
  .text.MemManage_Handler
-                0x08000980        0x8 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_it.c.o
-                0x08000980                MemManage_Handler
+                0x08000900        0x8 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_it.c.o
+                0x08000900                MemManage_Handler
  .text.BusFault_Handler
-                0x08000988        0x8 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_it.c.o
-                0x08000988                BusFault_Handler
+                0x08000908        0x8 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_it.c.o
+                0x08000908                BusFault_Handler
  .text.UsageFault_Handler
-                0x08000990        0x8 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_it.c.o
-                0x08000990                UsageFault_Handler
+                0x08000910        0x8 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_it.c.o
+                0x08000910                UsageFault_Handler
  .text.SVC_Handler
-                0x08000998        0xc CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_it.c.o
-                0x08000998                SVC_Handler
+                0x08000918        0xc CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_it.c.o
+                0x08000918                SVC_Handler
  .text.DebugMon_Handler
-                0x080009a4        0xc CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_it.c.o
-                0x080009a4                DebugMon_Handler
+                0x08000924        0xc CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_it.c.o
+                0x08000924                DebugMon_Handler
  .text.PendSV_Handler
-                0x080009b0        0xc CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_it.c.o
-                0x080009b0                PendSV_Handler
+                0x08000930        0xc CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_it.c.o
+                0x08000930                PendSV_Handler
  .text.SysTick_Handler
-                0x080009bc        0xc CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_it.c.o
-                0x080009bc                SysTick_Handler
+                0x0800093c        0xc CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_it.c.o
+                0x0800093c                SysTick_Handler
  .text.SystemInit
-                0x080009c8        0xc CMakeFiles/roboticarmwaterwizard.dir/Core/Src/system_stm32f1xx.c.o
-                0x080009c8                SystemInit
+                0x08000948        0xc CMakeFiles/roboticarmwaterwizard.dir/Core/Src/system_stm32f1xx.c.o
+                0x08000948                SystemInit
  .text.HAL_Init
-                0x080009d4       0x2c CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.o
-                0x080009d4                HAL_Init
+                0x08000954       0x2c CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.o
+                0x08000954                HAL_Init
  .text.HAL_InitTick
-                0x08000a00       0x60 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.o
-                0x08000a00                HAL_InitTick
+                0x08000980       0x60 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.o
+                0x08000980                HAL_InitTick
  .text.HAL_IncTick
-                0x08000a60       0x24 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.o
-                0x08000a60                HAL_IncTick
+                0x080009e0       0x24 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.o
+                0x080009e0                HAL_IncTick
  .text.HAL_GetTick
-                0x08000a84       0x14 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.o
-                0x08000a84                HAL_GetTick
+                0x08000a04       0x14 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.o
+                0x08000a04                HAL_GetTick
  .text.HAL_Delay
-                0x08000a98       0x48 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.o
-                0x08000a98                HAL_Delay
+                0x08000a18       0x48 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.o
+                0x08000a18                HAL_Delay
  .text.__NVIC_SetPriorityGrouping
-                0x08000ae0       0x48 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.o
+                0x08000a60       0x48 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.o
  .text.__NVIC_GetPriorityGrouping
-                0x08000b28       0x1c CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.o
+                0x08000aa8       0x1c CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.o
  .text.__NVIC_SetPriority
-                0x08000b44       0x54 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.o
+                0x08000ac4       0x54 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.o
  .text.NVIC_EncodePriority
-                0x08000b98       0x64 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.o
+                0x08000b18       0x64 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.o
  .text.SysTick_Config
-                0x08000bfc       0x44 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.o
+                0x08000b7c       0x44 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.o
  .text.HAL_NVIC_SetPriorityGrouping
-                0x08000c40       0x16 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.o
-                0x08000c40                HAL_NVIC_SetPriorityGrouping
+                0x08000bc0       0x16 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.o
+                0x08000bc0                HAL_NVIC_SetPriorityGrouping
  .text.HAL_NVIC_SetPriority
-                0x08000c56       0x38 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.o
-                0x08000c56                HAL_NVIC_SetPriority
+                0x08000bd6       0x38 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.o
+                0x08000bd6                HAL_NVIC_SetPriority
  .text.HAL_SYSTICK_Config
-                0x08000c8e       0x18 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.o
-                0x08000c8e                HAL_SYSTICK_Config
- *fill*         0x08000ca6        0x2 
+                0x08000c0e       0x18 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.o
+                0x08000c0e                HAL_SYSTICK_Config
+ *fill*         0x08000c26        0x2 
  .text.HAL_FLASH_Program
-                0x08000ca8       0xe0 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.o
-                0x08000ca8                HAL_FLASH_Program
+                0x08000c28       0xe0 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.o
+                0x08000c28                HAL_FLASH_Program
  .text.HAL_FLASH_Unlock
-                0x08000d88       0x4c CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.o
-                0x08000d88                HAL_FLASH_Unlock
+                0x08000d08       0x4c CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.o
+                0x08000d08                HAL_FLASH_Unlock
  .text.HAL_FLASH_Lock
-                0x08000dd4       0x20 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.o
-                0x08000dd4                HAL_FLASH_Lock
+                0x08000d54       0x20 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.o
+                0x08000d54                HAL_FLASH_Lock
  .text.FLASH_Program_HalfWord
-                0x08000df4       0x38 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.o
+                0x08000d74       0x38 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.o
  .text.FLASH_WaitForLastOperation
-                0x08000e2c       0x8c CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.o
-                0x08000e2c                FLASH_WaitForLastOperation
+                0x08000dac       0x8c CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.o
+                0x08000dac                FLASH_WaitForLastOperation
  .text.FLASH_SetErrorCode
-                0x08000eb8       0xa0 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.o
+                0x08000e38       0xa0 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.o
  .text.HAL_GPIO_ReadPin
-                0x08000f58       0x2e CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.o
-                0x08000f58                HAL_GPIO_ReadPin
+                0x08000ed8       0x2e CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.o
+                0x08000ed8                HAL_GPIO_ReadPin
  .text.HAL_GPIO_WritePin
-                0x08000f86       0x30 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.o
-                0x08000f86                HAL_GPIO_WritePin
- .text.HAL_GPIO_TogglePin
-                0x08000fb6       0x32 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.o
-                0x08000fb6                HAL_GPIO_TogglePin
+                0x08000f06       0x30 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.o
+                0x08000f06                HAL_GPIO_WritePin
+ *fill*         0x08000f36        0x2 
  .text.HAL_RCC_NMI_IRQHandler
-                0x08000fe8       0x28 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.o
-                0x08000fe8                HAL_RCC_NMI_IRQHandler
+                0x08000f38       0x28 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.o
+                0x08000f38                HAL_RCC_NMI_IRQHandler
  .text.HAL_RCC_CSSCallback
-                0x08001010        0xc CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.o
-                0x08001010                HAL_RCC_CSSCallback
+                0x08000f60        0xc CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.o
+                0x08000f60                HAL_RCC_CSSCallback
  .text.Reset_Handler
-                0x0800101c       0x48 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/startup_stm32f103xb.s.o
-                0x0800101c                Reset_Handler
+                0x08000f6c       0x48 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/startup_stm32f103xb.s.o
+                0x08000f6c                Reset_Handler
  .text.Default_Handler
-                0x08001064        0x2 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/startup_stm32f103xb.s.o
-                0x08001064                RTC_Alarm_IRQHandler
-                0x08001064                EXTI2_IRQHandler
-                0x08001064                TIM1_CC_IRQHandler
-                0x08001064                PVD_IRQHandler
-                0x08001064                EXTI3_IRQHandler
-                0x08001064                EXTI0_IRQHandler
-                0x08001064                I2C2_EV_IRQHandler
-                0x08001064                ADC1_2_IRQHandler
-                0x08001064                SPI1_IRQHandler
-                0x08001064                TAMPER_IRQHandler
-                0x08001064                DMA1_Channel4_IRQHandler
-                0x08001064                USART3_IRQHandler
-                0x08001064                RTC_IRQHandler
-                0x08001064                DMA1_Channel7_IRQHandler
-                0x08001064                CAN1_RX1_IRQHandler
-                0x08001064                TIM4_IRQHandler
-                0x08001064                I2C1_EV_IRQHandler
-                0x08001064                DMA1_Channel6_IRQHandler
-                0x08001064                TIM3_IRQHandler
-                0x08001064                RCC_IRQHandler
-                0x08001064                TIM1_TRG_COM_IRQHandler
-                0x08001064                DMA1_Channel1_IRQHandler
-                0x08001064                Default_Handler
-                0x08001064                EXTI15_10_IRQHandler
-                0x08001064                EXTI9_5_IRQHandler
-                0x08001064                SPI2_IRQHandler
-                0x08001064                DMA1_Channel5_IRQHandler
-                0x08001064                EXTI4_IRQHandler
-                0x08001064                USB_LP_CAN1_RX0_IRQHandler
-                0x08001064                USB_HP_CAN1_TX_IRQHandler
-                0x08001064                DMA1_Channel3_IRQHandler
-                0x08001064                TIM1_UP_IRQHandler
-                0x08001064                WWDG_IRQHandler
-                0x08001064                TIM2_IRQHandler
-                0x08001064                TIM1_BRK_IRQHandler
-                0x08001064                EXTI1_IRQHandler
-                0x08001064                USART2_IRQHandler
-                0x08001064                I2C2_ER_IRQHandler
-                0x08001064                DMA1_Channel2_IRQHandler
-                0x08001064                CAN1_SCE_IRQHandler
-                0x08001064                FLASH_IRQHandler
-                0x08001064                USART1_IRQHandler
-                0x08001064                I2C1_ER_IRQHandler
-                0x08001064                USBWakeUp_IRQHandler
+                0x08000fb4        0x2 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/startup_stm32f103xb.s.o
+                0x08000fb4                RTC_Alarm_IRQHandler
+                0x08000fb4                EXTI2_IRQHandler
+                0x08000fb4                TIM1_CC_IRQHandler
+                0x08000fb4                PVD_IRQHandler
+                0x08000fb4                EXTI3_IRQHandler
+                0x08000fb4                EXTI0_IRQHandler
+                0x08000fb4                I2C2_EV_IRQHandler
+                0x08000fb4                ADC1_2_IRQHandler
+                0x08000fb4                SPI1_IRQHandler
+                0x08000fb4                TAMPER_IRQHandler
+                0x08000fb4                DMA1_Channel4_IRQHandler
+                0x08000fb4                USART3_IRQHandler
+                0x08000fb4                RTC_IRQHandler
+                0x08000fb4                DMA1_Channel7_IRQHandler
+                0x08000fb4                CAN1_RX1_IRQHandler
+                0x08000fb4                TIM4_IRQHandler
+                0x08000fb4                I2C1_EV_IRQHandler
+                0x08000fb4                DMA1_Channel6_IRQHandler
+                0x08000fb4                TIM3_IRQHandler
+                0x08000fb4                RCC_IRQHandler
+                0x08000fb4                TIM1_TRG_COM_IRQHandler
+                0x08000fb4                DMA1_Channel1_IRQHandler
+                0x08000fb4                Default_Handler
+                0x08000fb4                EXTI15_10_IRQHandler
+                0x08000fb4                EXTI9_5_IRQHandler
+                0x08000fb4                SPI2_IRQHandler
+                0x08000fb4                DMA1_Channel5_IRQHandler
+                0x08000fb4                EXTI4_IRQHandler
+                0x08000fb4                USB_LP_CAN1_RX0_IRQHandler
+                0x08000fb4                USB_HP_CAN1_TX_IRQHandler
+                0x08000fb4                DMA1_Channel3_IRQHandler
+                0x08000fb4                TIM1_UP_IRQHandler
+                0x08000fb4                WWDG_IRQHandler
+                0x08000fb4                TIM2_IRQHandler
+                0x08000fb4                TIM1_BRK_IRQHandler
+                0x08000fb4                EXTI1_IRQHandler
+                0x08000fb4                USART2_IRQHandler
+                0x08000fb4                I2C2_ER_IRQHandler
+                0x08000fb4                DMA1_Channel2_IRQHandler
+                0x08000fb4                CAN1_SCE_IRQHandler
+                0x08000fb4                FLASH_IRQHandler
+                0x08000fb4                USART1_IRQHandler
+                0x08000fb4                I2C1_ER_IRQHandler
+                0x08000fb4                USBWakeUp_IRQHandler
  *(.glue_7)
- .glue_7        0x08001066        0x0 linker stubs
+ .glue_7        0x08000fb6        0x0 linker stubs
  *(.glue_7t)
- .glue_7t       0x08001066        0x0 linker stubs
+ .glue_7t       0x08000fb6        0x0 linker stubs
  *(.eh_frame)
- *fill*         0x08001066        0x2 
- .eh_frame      0x08001068        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-m/nofp/crtbegin.o
+ *fill*         0x08000fb6        0x2 
+ .eh_frame      0x08000fb8        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-m/nofp/crtbegin.o
  *(.init)
- .init          0x08001068        0x4 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-m/nofp/crti.o
-                0x08001068                _init
- .init          0x0800106c        0x8 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-m/nofp/crtn.o
+ .init          0x08000fb8        0x4 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-m/nofp/crti.o
+                0x08000fb8                _init
+ .init          0x08000fbc        0x8 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-m/nofp/crtn.o
  *(.fini)
- .fini          0x08001074        0x4 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-m/nofp/crti.o
-                0x08001074                _fini
- .fini          0x08001078        0x8 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-m/nofp/crtn.o
-                0x08001080                        . = ALIGN (0x4)
-                0x08001080                        _etext = .
+ .fini          0x08000fc4        0x4 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-m/nofp/crti.o
+                0x08000fc4                _fini
+ .fini          0x08000fc8        0x8 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-m/nofp/crtn.o
+                0x08000fd0                        . = ALIGN (0x4)
+                0x08000fd0                        _etext = .
 
-.vfp11_veneer   0x08001080        0x0
- .vfp11_veneer  0x08001080        0x0 linker stubs
+.vfp11_veneer   0x08000fd0        0x0
+ .vfp11_veneer  0x08000fd0        0x0 linker stubs
 
-.v4_bx          0x08001080        0x0
- .v4_bx         0x08001080        0x0 linker stubs
+.v4_bx          0x08000fd0        0x0
+ .v4_bx         0x08000fd0        0x0 linker stubs
 
-.iplt           0x08001080        0x0
- .iplt          0x08001080        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-m/nofp/crtbegin.o
+.iplt           0x08000fd0        0x0
+ .iplt          0x08000fd0        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-m/nofp/crtbegin.o
 
-.rodata         0x08001080       0x80
-                0x08001080                        . = ALIGN (0x4)
+.rodata         0x08000fd0       0x80
+                0x08000fd0                        . = ALIGN (0x4)
  *(.rodata)
  *(.rodata*)
  .rodata.input_pins
-                0x08001080       0x40 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
-                0x08001080                input_pins
+                0x08000fd0       0x40 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+                0x08000fd0                input_pins
  .rodata.output_pins
-                0x080010c0       0x40 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
-                0x080010c0                output_pins
-                0x08001100                        . = ALIGN (0x4)
+                0x08001010       0x40 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+                0x08001010                output_pins
+                0x08001050                        . = ALIGN (0x4)
 
-.ARM.extab      0x08001100        0x0
-                0x08001100                        . = ALIGN (0x4)
+.ARM.extab      0x08001050        0x0
+                0x08001050                        . = ALIGN (0x4)
  *(.ARM.extab* .gnu.linkonce.armextab.*)
-                0x08001100                        . = ALIGN (0x4)
+                0x08001050                        . = ALIGN (0x4)
 
-.ARM            0x08001100        0x0
-                0x08001100                        . = ALIGN (0x4)
-                0x08001100                        __exidx_start = .
+.ARM            0x08001050        0x0
+                0x08001050                        . = ALIGN (0x4)
+                0x08001050                        __exidx_start = .
  *(.ARM.exidx*)
-                0x08001100                        __exidx_end = .
-                0x08001100                        . = ALIGN (0x4)
+                0x08001050                        __exidx_end = .
+                0x08001050                        . = ALIGN (0x4)
 
-.preinit_array  0x08001100        0x0
-                0x08001100                        . = ALIGN (0x4)
-                0x08001100                        PROVIDE (__preinit_array_start = .)
+.preinit_array  0x08001050        0x0
+                0x08001050                        . = ALIGN (0x4)
+                0x08001050                        PROVIDE (__preinit_array_start = .)
  *(.preinit_array*)
-                0x08001100                        PROVIDE (__preinit_array_end = .)
-                0x08001100                        . = ALIGN (0x4)
+                0x08001050                        PROVIDE (__preinit_array_end = .)
+                0x08001050                        . = ALIGN (0x4)
 
-.init_array     0x08001100        0x4
-                0x08001100                        . = ALIGN (0x4)
-                0x08001100                        PROVIDE (__init_array_start = .)
+.init_array     0x08001050        0x4
+                0x08001050                        . = ALIGN (0x4)
+                0x08001050                        PROVIDE (__init_array_start = .)
  *(SORT_BY_NAME(.init_array.*))
  *(.init_array*)
- .init_array    0x08001100        0x4 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-m/nofp/crtbegin.o
-                0x08001104                        PROVIDE (__init_array_end = .)
-                0x08001104                        . = ALIGN (0x4)
+ .init_array    0x08001050        0x4 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-m/nofp/crtbegin.o
+                0x08001054                        PROVIDE (__init_array_end = .)
+                0x08001054                        . = ALIGN (0x4)
 
-.fini_array     0x08001104        0x4
-                0x08001104                        . = ALIGN (0x4)
-                0x08001104                        PROVIDE (__fini_array_start = .)
+.fini_array     0x08001054        0x4
+                0x08001054                        . = ALIGN (0x4)
+                0x08001054                        PROVIDE (__fini_array_start = .)
  *(SORT_BY_NAME(.fini_array.*))
  *(.fini_array*)
- .fini_array    0x08001104        0x4 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-m/nofp/crtbegin.o
-                0x08001108                        PROVIDE (__fini_array_end = .)
-                0x08001108                        . = ALIGN (0x4)
-                0x08001108                        _sidata = LOADADDR (.data)
+ .fini_array    0x08001054        0x4 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-m/nofp/crtbegin.o
+                0x08001058                        PROVIDE (__fini_array_end = .)
+                0x08001058                        . = ALIGN (0x4)
+                0x08001058                        _sidata = LOADADDR (.data)
 
-.rel.dyn        0x08001108        0x0
- .rel.iplt      0x08001108        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-m/nofp/crtbegin.o
+.rel.dyn        0x08001058        0x0
+ .rel.iplt      0x08001058        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-m/nofp/crtbegin.o
 
-.data           0x20000000        0xc load address 0x08001108
+.data           0x20000000        0xc load address 0x08001058
                 0x20000000                        . = ALIGN (0x4)
                 0x20000000                        _sdata = .
  *(.data)
@@ -4882,19 +4882,19 @@ LOAD /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-m/nofp/crtn.o
                 0x2000000c                        _edata = .
 
 .tm_clone_table
-                0x2000000c        0x0 load address 0x08001114
+                0x2000000c        0x0 load address 0x08001064
  .tm_clone_table
                 0x2000000c        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-m/nofp/crtbegin.o
  .tm_clone_table
                 0x2000000c        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-m/nofp/crtend.o
 
-.igot.plt       0x2000000c        0x0 load address 0x08001114
+.igot.plt       0x2000000c        0x0 load address 0x08001064
  .igot.plt      0x2000000c        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-m/nofp/crtbegin.o
                 0x2000000c                        . = ALIGN (0x4)
 
-.bss            0x20000010      0x500 load address 0x08001114
+.bss            0x20000010      0x4f8 load address 0x08001064
                 0x20000010                        _sbss = .
-                0x20000b10                        __bss_start__ = _sbss
+                0x20000b08                        __bss_start__ = _sbss
  *(.bss)
  .bss           0x20000010       0x1c /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-m/nofp/crtbegin.o
  *(.bss*)
@@ -4909,30 +4909,26 @@ LOAD /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-m/nofp/crtn.o
  .bss.is_playing
                 0x200004df        0x1 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
                 0x200004df                is_playing
- .bss.led_mode  0x200004e0        0x1 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- *fill*         0x200004e1        0x3 
- .bss.led_last_toggle
-                0x200004e4        0x4 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .bss.uwTick    0x200004e8        0x4 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.o
-                0x200004e8                uwTick
- *fill*         0x200004ec        0x4 
- .bss.pFlash    0x200004f0       0x20 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.o
-                0x200004f0                pFlash
+ .bss.uwTick    0x200004e0        0x4 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.o
+                0x200004e0                uwTick
+ *fill*         0x200004e4        0x4 
+ .bss.pFlash    0x200004e8       0x20 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.o
+                0x200004e8                pFlash
  *(COMMON)
-                0x20000510                        . = ALIGN (0x4)
-                0x20000510                        _ebss = .
-                0x20000b10                        __bss_end__ = _ebss
+                0x20000508                        . = ALIGN (0x4)
+                0x20000508                        _ebss = .
+                0x20000b08                        __bss_end__ = _ebss
 
 ._user_heap_stack
-                0x20000510      0x600 load address 0x08001114
-                0x20000510                        . = ALIGN (0x8)
+                0x20000508      0x600 load address 0x08001064
+                0x20000508                        . = ALIGN (0x8)
                 [!provide]                        PROVIDE (end = .)
-                0x20000b10                        PROVIDE (_end = .)
-                0x20000710                        . = (. + _Min_Heap_Size)
- *fill*         0x20000510      0x200 
-                0x20000b10                        . = (. + _Min_Stack_Size)
- *fill*         0x20000710      0x400 
-                0x20000b10                        . = ALIGN (0x8)
+                0x20000b08                        PROVIDE (_end = .)
+                0x20000708                        . = (. + _Min_Heap_Size)
+ *fill*         0x20000508      0x200 
+                0x20000b08                        . = (. + _Min_Stack_Size)
+ *fill*         0x20000708      0x400 
+                0x20000b08                        . = ALIGN (0x8)
 
 /DISCARD/
  libc.a(*)
@@ -4940,18 +4936,18 @@ LOAD /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-m/nofp/crtn.o
  libgcc.a(*)
                 0x20005000                        _estack = (ORIGIN (RAM) + LENGTH (RAM))
 
-.isr_vector     0x08001114        0x0
-                0x08001114                        . = ALIGN (0x4)
+.isr_vector     0x08001064        0x0
+                0x08001064                        . = ALIGN (0x4)
  *(.isr_vector)
-                0x08001114                        . = ALIGN (0x4)
+                0x08001064                        . = ALIGN (0x4)
 
-.text           0x08001114        0x0
-                0x08001114                        . = ALIGN (0x4)
+.text           0x08001064        0x0
+                0x08001064                        . = ALIGN (0x4)
  *(.text)
  *(.text*)
  *(.rodata*)
  *(.rodata)
-                0x08001114                        . = ALIGN (0x4)
+                0x08001064                        . = ALIGN (0x4)
  *(.init)
  *(.fini)
 
@@ -4961,28 +4957,28 @@ LOAD /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-m/nofp/crtn.o
 .ARM.exidx
  *(.ARM.exidx* .gnu.linkonce.armexidx.*)
 
-.data           0x20000b10        0x0 load address 0x08001080
-                0x20000b10                        . = ALIGN (0x4)
-                0x20000b10                        __data_start__ = .
+.data           0x20000b08        0x0 load address 0x08000fd0
+                0x20000b08                        . = ALIGN (0x4)
+                0x20000b08                        __data_start__ = .
  *(.data)
-                0x20000b10                        . = ALIGN (0x4)
-                0x20000b10                        __data_end__ = .
+                0x20000b08                        . = ALIGN (0x4)
+                0x20000b08                        __data_end__ = .
 
-.bss            0x20000b10        0x0
-                0x20000b10                        . = ALIGN (0x4)
-                0x20000b10                        __bss_start__ = .
+.bss            0x20000b08        0x0
+                0x20000b08                        . = ALIGN (0x4)
+                0x20000b08                        __bss_start__ = .
  *(.bss)
  *(COMMON)
-                0x20000b10                        . = ALIGN (0x4)
-                0x20000b10                        __bss_end__ = .
+                0x20000b08                        . = ALIGN (0x4)
+                0x20000b08                        __bss_end__ = .
 
-.heap           0x20000b10        0x0
-                0x20000b10                        . = .
+.heap           0x20000b08        0x0
+                0x20000b08                        . = .
 
-.stack          0x20000b10        0x0
-                0x20000b10                        . = .
+.stack          0x20000b08        0x0
+                0x20000b08                        . = .
                 0x20005000                        _heap_end = (ORIGIN (RAM) + LENGTH (RAM))
-                0x20000b10                        _end = .
+                0x20000b08                        _end = .
 OUTPUT(roboticarmwaterwizard.elf elf32-littlearm)
 LOAD linker stubs
 LOAD /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a
@@ -5037,31 +5033,31 @@ LOAD /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-m/nofp/libgcc.a
  .comment       0x00000026       0x27 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.o
  .comment       0x00000026       0x27 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-m/nofp/crtend.o
 
-.debug_info     0x00000000     0x3152
+.debug_info     0x00000000     0x311c
  .debug_info    0x00000000      0x10b /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(libc_a-init.o)
- .debug_info    0x0000010b      0x7a9 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_info    0x000008b4      0x1e5 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_hal_msp.c.o
- .debug_info    0x00000a99      0x11a CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_it.c.o
- .debug_info    0x00000bb3      0x208 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/system_stm32f1xx.c.o
- .debug_info    0x00000dbb      0x6f8 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.o
- .debug_info    0x000014b3      0xa63 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.o
- .debug_info    0x00001f16      0x4c8 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.o
- .debug_info    0x000023de      0x593 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.o
- .debug_info    0x00002971      0x7b1 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.o
- .debug_info    0x00003122       0x30 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/startup_stm32f103xb.s.o
+ .debug_info    0x0000010b      0x773 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_info    0x0000087e      0x1e5 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_hal_msp.c.o
+ .debug_info    0x00000a63      0x11a CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_it.c.o
+ .debug_info    0x00000b7d      0x208 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/system_stm32f1xx.c.o
+ .debug_info    0x00000d85      0x6f8 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.o
+ .debug_info    0x0000147d      0xa63 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.o
+ .debug_info    0x00001ee0      0x4c8 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.o
+ .debug_info    0x000023a8      0x593 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.o
+ .debug_info    0x0000293b      0x7b1 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.o
+ .debug_info    0x000030ec       0x30 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/startup_stm32f103xb.s.o
 
-.debug_abbrev   0x00000000     0x126f
+.debug_abbrev   0x00000000     0x1266
  .debug_abbrev  0x00000000       0xc9 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(libc_a-init.o)
- .debug_abbrev  0x000000c9      0x32c CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_abbrev  0x000003f5       0xdb CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_hal_msp.c.o
- .debug_abbrev  0x000004d0       0x75 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_it.c.o
- .debug_abbrev  0x00000545      0x140 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/system_stm32f1xx.c.o
- .debug_abbrev  0x00000685      0x201 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.o
- .debug_abbrev  0x00000886      0x2f8 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.o
- .debug_abbrev  0x00000b7e      0x250 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.o
- .debug_abbrev  0x00000dce      0x1ca CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.o
- .debug_abbrev  0x00000f98      0x2b3 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.o
- .debug_abbrev  0x0000124b       0x24 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/startup_stm32f103xb.s.o
+ .debug_abbrev  0x000000c9      0x323 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_abbrev  0x000003ec       0xdb CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_hal_msp.c.o
+ .debug_abbrev  0x000004c7       0x75 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_it.c.o
+ .debug_abbrev  0x0000053c      0x140 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/system_stm32f1xx.c.o
+ .debug_abbrev  0x0000067c      0x201 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.o
+ .debug_abbrev  0x0000087d      0x2f8 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.o
+ .debug_abbrev  0x00000b75      0x250 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.o
+ .debug_abbrev  0x00000dc5      0x1ca CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.o
+ .debug_abbrev  0x00000f8f      0x2b3 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.o
+ .debug_abbrev  0x00001242       0x24 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/startup_stm32f103xb.s.o
 
 .debug_loclists
                 0x00000000       0x65
@@ -5092,44 +5088,44 @@ LOAD /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-m/nofp/libgcc.a
  .debug_aranges
                 0x00000498       0x28 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/startup_stm32f103xb.s.o
 
-.debug_line     0x00000000     0x4101
+.debug_line     0x00000000     0x40cb
  .debug_line    0x00000000      0x11e /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(libc_a-init.o)
- .debug_line    0x0000011e      0x8c5 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_line    0x000009e3      0x40f CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_hal_msp.c.o
- .debug_line    0x00000df2      0x4c0 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_it.c.o
- .debug_line    0x000012b2      0x48d CMakeFiles/roboticarmwaterwizard.dir/Core/Src/system_stm32f1xx.c.o
- .debug_line    0x0000173f      0x6be CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.o
- .debug_line    0x00001dfd      0x888 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.o
- .debug_line    0x00002685      0x772 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.o
- .debug_line    0x00002df7      0x71b CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.o
- .debug_line    0x00003512      0xb77 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.o
- .debug_line    0x00004089       0x78 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/startup_stm32f103xb.s.o
+ .debug_line    0x0000011e      0x88f CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_line    0x000009ad      0x40f CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_hal_msp.c.o
+ .debug_line    0x00000dbc      0x4c0 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_it.c.o
+ .debug_line    0x0000127c      0x48d CMakeFiles/roboticarmwaterwizard.dir/Core/Src/system_stm32f1xx.c.o
+ .debug_line    0x00001709      0x6be CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.o
+ .debug_line    0x00001dc7      0x888 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.o
+ .debug_line    0x0000264f      0x772 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.o
+ .debug_line    0x00002dc1      0x71b CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.o
+ .debug_line    0x000034dc      0xb77 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.o
+ .debug_line    0x00004053       0x78 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/startup_stm32f103xb.s.o
 
-.debug_str      0x00000000    0x7c0d0
- .debug_str     0x00000000    0x7c0d0 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(libc_a-init.o)
+.debug_str      0x00000000    0x7c090
+ .debug_str     0x00000000    0x7c090 /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(libc_a-init.o)
                                 0x1f2 (size before relaxing)
- .debug_str     0x0007c0d0    0x7ad81 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_str     0x0007c0d0    0x7a94e CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_hal_msp.c.o
- .debug_str     0x0007c0d0    0x7a985 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_it.c.o
- .debug_str     0x0007c0d0    0x7a96f CMakeFiles/roboticarmwaterwizard.dir/Core/Src/system_stm32f1xx.c.o
- .debug_str     0x0007c0d0    0x7b0ac CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.o
- .debug_str     0x0007c0d0    0x7afe4 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.o
- .debug_str     0x0007c0d0    0x7ac34 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.o
- .debug_str     0x0007c0d0    0x7acf4 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.o
- .debug_str     0x0007c0d0    0x7ad93 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.o
- .debug_str     0x0007c0d0       0xa9 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/startup_stm32f103xb.s.o
+ .debug_str     0x0007c090    0x7ad5c CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_str     0x0007c090    0x7a94e CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_hal_msp.c.o
+ .debug_str     0x0007c090    0x7a985 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_it.c.o
+ .debug_str     0x0007c090    0x7a96f CMakeFiles/roboticarmwaterwizard.dir/Core/Src/system_stm32f1xx.c.o
+ .debug_str     0x0007c090    0x7b0ac CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.o
+ .debug_str     0x0007c090    0x7afe4 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.o
+ .debug_str     0x0007c090    0x7ac34 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.o
+ .debug_str     0x0007c090    0x7acf4 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.o
+ .debug_str     0x0007c090    0x7ad93 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.o
+ .debug_str     0x0007c090       0xa9 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/startup_stm32f103xb.s.o
 
-.debug_frame    0x00000000     0x1064
+.debug_frame    0x00000000     0x105c
  .debug_frame   0x00000000       0x2c /usr/lib/gcc/arm-none-eabi/13.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a(libc_a-init.o)
- .debug_frame   0x0000002c      0x1d4 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_frame   0x00000200       0x38 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_hal_msp.c.o
- .debug_frame   0x00000238      0x108 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_it.c.o
- .debug_frame   0x00000340       0x58 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/system_stm32f1xx.c.o
- .debug_frame   0x00000398      0x334 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.o
- .debug_frame   0x000006cc      0x428 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.o
- .debug_frame   0x00000af4      0x20c CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.o
- .debug_frame   0x00000d00      0x14c CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.o
- .debug_frame   0x00000e4c      0x218 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.o
+ .debug_frame   0x0000002c      0x1cc CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_frame   0x000001f8       0x38 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_hal_msp.c.o
+ .debug_frame   0x00000230      0x108 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_it.c.o
+ .debug_frame   0x00000338       0x58 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/system_stm32f1xx.c.o
+ .debug_frame   0x00000390      0x334 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.o
+ .debug_frame   0x000006c4      0x428 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.o
+ .debug_frame   0x00000aec      0x20c CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.o
+ .debug_frame   0x00000cf8      0x14c CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.o
+ .debug_frame   0x00000e44      0x218 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.o
 
 .debug_rnglists
                 0x00000000      0x358
@@ -5154,46 +5150,46 @@ LOAD /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v7-m/nofp/libgcc.a
  .debug_rnglists
                 0x0000033f       0x19 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/startup_stm32f103xb.s.o
 
-.debug_macro    0x00000000    0x157b3
- .debug_macro   0x00000000      0x190 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_macro   0x00000190      0xac6 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_macro   0x00000c56      0x20f CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_macro   0x00000e65       0x2e CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_macro   0x00000e93       0x22 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_macro   0x00000eb5      0x34e CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_macro   0x00001203       0x1c CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_macro   0x0000121f       0x22 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_macro   0x00001241       0xbd CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_macro   0x000012fe      0xd23 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_macro   0x00002021     0xe09e CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_macro   0x000100bf       0x6d CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_macro   0x0001012c     0x34a2 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_macro   0x000135ce      0x190 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_macro   0x0001375e       0x5c CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_macro   0x000137ba      0x5bc CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_macro   0x00013d76      0x289 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_macro   0x00013fff      0x1cb CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_macro   0x000141ca      0x114 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_macro   0x000142de      0x1b2 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_macro   0x00014490       0x27 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_macro   0x000144b7      0x136 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_macro   0x000145ed      0x1bc CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_macro   0x000147a9       0x34 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_macro   0x000147dd       0x3c CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_macro   0x00014819       0x57 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_macro   0x00014870       0x87 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_macro   0x000148f7      0x240 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_macro   0x00014b37      0x140 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_macro   0x00014c77       0x83 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_macro   0x00014cfa       0x22 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
- .debug_macro   0x00014d1c      0x145 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_hal_msp.c.o
- .debug_macro   0x00014e61      0x14f CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_it.c.o
- .debug_macro   0x00014fb0      0x13b CMakeFiles/roboticarmwaterwizard.dir/Core/Src/system_stm32f1xx.c.o
- .debug_macro   0x000150eb      0x15f CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.o
- .debug_macro   0x0001524a      0x13b CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.o
- .debug_macro   0x00015385      0x13b CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.o
- .debug_macro   0x000154c0      0x1a6 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.o
- .debug_macro   0x00015666      0x14d CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.o
+.debug_macro    0x00000000    0x157b9
+ .debug_macro   0x00000000      0x196 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_macro   0x00000196      0xac6 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_macro   0x00000c5c      0x20f CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_macro   0x00000e6b       0x2e CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_macro   0x00000e99       0x22 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_macro   0x00000ebb      0x34e CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_macro   0x00001209       0x1c CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_macro   0x00001225       0x22 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_macro   0x00001247       0xbd CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_macro   0x00001304      0xd23 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_macro   0x00002027     0xe09e CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_macro   0x000100c5       0x6d CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_macro   0x00010132     0x34a2 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_macro   0x000135d4      0x190 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_macro   0x00013764       0x5c CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_macro   0x000137c0      0x5bc CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_macro   0x00013d7c      0x289 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_macro   0x00014005      0x1cb CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_macro   0x000141d0      0x114 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_macro   0x000142e4      0x1b2 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_macro   0x00014496       0x27 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_macro   0x000144bd      0x136 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_macro   0x000145f3      0x1bc CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_macro   0x000147af       0x34 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_macro   0x000147e3       0x3c CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_macro   0x0001481f       0x57 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_macro   0x00014876       0x87 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_macro   0x000148fd      0x240 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_macro   0x00014b3d      0x140 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_macro   0x00014c7d       0x83 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_macro   0x00014d00       0x22 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/main.c.o
+ .debug_macro   0x00014d22      0x145 CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_hal_msp.c.o
+ .debug_macro   0x00014e67      0x14f CMakeFiles/roboticarmwaterwizard.dir/Core/Src/stm32f1xx_it.c.o
+ .debug_macro   0x00014fb6      0x13b CMakeFiles/roboticarmwaterwizard.dir/Core/Src/system_stm32f1xx.c.o
+ .debug_macro   0x000150f1      0x15f CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c.o
+ .debug_macro   0x00015250      0x13b CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c.o
+ .debug_macro   0x0001538b      0x13b CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c.o
+ .debug_macro   0x000154c6      0x1a6 CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c.o
+ .debug_macro   0x0001566c      0x14d CMakeFiles/roboticarmwaterwizard.dir/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c.o
 
 .debug_line_str
                 0x00000000       0x8f
